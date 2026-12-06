@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/hashicorp-vault/compare/rust-v0.2.0...rust-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **rust:** Bump the rust group across 1 directory with 2 updates ([#23](https://github.com/grow-codes-packages/hashicorp-vault/issues/23)) ([54ff816](https://github.com/grow-codes-packages/hashicorp-vault/commit/54ff816ed2b34260ee0d108d4c8b2fd6de1c297d))
+
 ## [0.2.0](https://github.com/grow-codes-packages/hashicorp-vault/compare/rust-v0.1.2...rust-v0.2.0) (2026-11-20)
 
 

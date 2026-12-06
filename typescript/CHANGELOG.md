@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/hashicorp-vault/compare/typescript-v0.2.0...typescript-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **typescript:** Bump cross-spawn from 7.0.6 to 7.1.2 in /typescript ([#25](https://github.com/grow-codes-packages/hashicorp-vault/issues/25)) ([7d923e8](https://github.com/grow-codes-packages/hashicorp-vault/commit/7d923e85fbd9b53e6e58458c07b22263a1c91b0d))
+* **typescript:** Bump the typescript group across 1 directory with 5 updates ([#22](https://github.com/grow-codes-packages/hashicorp-vault/issues/22)) ([8d28ed4](https://github.com/grow-codes-packages/hashicorp-vault/commit/8d28ed436382a9bc86c3cec924dca61e0d63f33b))
+
 ## [0.2.0](https://github.com/grow-codes-packages/hashicorp-vault/compare/typescript-v0.1.1...typescript-v0.2.0) (2026-11-20)
 
 
